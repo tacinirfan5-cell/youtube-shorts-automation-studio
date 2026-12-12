@@ -1,4 +1,21 @@
 {
-  "source_ids": [],
-  "uploads": []
+  "source_ids": [
+    "dm_xb1eqxm",
+    "dm_xa3fzwc",
+    "dm_xba5k7q"
+  ],
+  "uploads": [
+    {
+      "source_id": "dm_xb1eqxm",
+      "youtube_id": "Jyq1HDzq4V0"
+    },
+    {
+      "source_id": "dm_xa3fzwc",
+      "youtube_id": "skEmkGdzzf4"
+    },
+    {
+      "source_id": "dm_xba5k7q",
+      "youtube_id": "eUyTxJzIL3M"
+    }
+  ]
 }
