@@ -1,5 +1,5 @@
 {
-  "video_type": "gta6_stream_edit",
+  "video_type": "game_exploration",
   "videos_per_day": 3,
   "publish_mode": "scheduled",
   "timezone_offset_hours": 6,
