@@ -2,7 +2,10 @@
   "source_ids": [
     "dm_xb1eqxm",
     "dm_xa3fzwc",
-    "dm_xba5k7q"
+    "dm_xba5k7q",
+    "dm_xbg0yn6",
+    "dm_xbsof76",
+    "dm_xb1n9vq"
   ],
   "uploads": [
     {
@@ -16,6 +19,18 @@
     {
       "source_id": "dm_xba5k7q",
       "youtube_id": "eUyTxJzIL3M"
+    },
+    {
+      "source_id": "dm_xbg0yn6",
+      "youtube_id": "9XZbF9DEOjw"
+    },
+    {
+      "source_id": "dm_xbsof76",
+      "youtube_id": "JYcd3NFmtcc"
+    },
+    {
+      "source_id": "dm_xb1n9vq",
+      "youtube_id": "gngpSXhdlgI"
     }
   ]
 }
